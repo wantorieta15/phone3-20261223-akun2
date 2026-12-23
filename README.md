@@ -11,7 +11,8 @@ A one-line comedy entry for the make.fun bounty
 
 > Reminder: dentist, Tuesday, 9 a.m. sharp. At 3%, I'm cancelling us both — tell your molars I tried, then chose death.
 
-116 characters, one line, spoken entirely by the phone.
+117 characters, one line, spoken entirely by the phone.
+Tested locally, the entry writes 117 characters to `entry.txt` with mode 644.
 
 ## Why it's funny
 
